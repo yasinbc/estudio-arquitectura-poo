@@ -22,7 +22,7 @@ public class Administrador
         usuarios = new ArrayList<String>(); //esto tiene que ser una ArrayList
     }
     
-    private void guardarUsuarios(String usuario){
+    public void guardarUsuarios(String usuario){
         usuarios.add(usuario);
     }
     
@@ -37,6 +37,21 @@ public class Administrador
             System.out.println(usuarios.get(numeroUsuarios));
         }else{
             //No pasa nada en el programa
+        }
+    }
+    
+    public void borrarUsuarios(String usuario){
+        if(usuarios.contains(usuario)){
+            usuarios.remove(usuario);
+        }
+    }
+    
+    public void modificarUsuario(String usuario){
+        // Implementación básica de modificación
+        if(usuarios.contains(usuario)){
+            System.out.println("Usuario " + usuario + " encontrado para modificación.");
+        } else {
+            System.out.println("Usuario " + usuario + " no encontrado.");
         }
     }
     
